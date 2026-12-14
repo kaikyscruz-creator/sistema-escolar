@@ -5,6 +5,7 @@ document.getElementById("formLogin").addEventListener("submit", function(event) 
     var senha = document.getElementById("senha").value;
 
     if (usuario == "admin" && senha == "123456") {
+        localStorage.setItem("logado", "sim");
         window.location.href = "painel.html";
     } else {
         document.getElementById("mensagemErro").textContent = "Usuário ou senha incorretos!";
