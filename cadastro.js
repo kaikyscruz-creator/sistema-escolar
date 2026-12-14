@@ -9,7 +9,7 @@ document.getElementById("formAluno").addEventListener("submit", function(event) 
 
     var aluno = {
         nome: document.getElementById("nome").value,
-        email: document.getElementById("email").value,
+        ra: document.getElementById("ra").value,
         curso: document.getElementById("curso").value
     };
 
