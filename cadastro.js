@@ -1,3 +1,4 @@
+
 if (localStorage.getItem("logado") != "sim") {
     window.location.href = "index.html";
 }
