@@ -5,9 +5,17 @@ if (localStorage.getItem("logado") != "sim") {
 
 var alunos = JSON.parse(localStorage.getItem("alunos")) || [];
 
-document.getElementById("totalAlunos").textContent = alunos.length;
+var total = document.getElementById("totalAlunos");
 
-document.getElementById("btnSair").addEventListener("click", function() {
-    localStorage.removeItem("logado");
-    window.location.href = "index.html";
-});
+if (total) {
+    total.textContent = alunos.length;
+}
+
+var botaoSair = document.getElementById("btnSair");
+
+if (botaoSair) {
+    botaoSair.addEventListener("click", function() {
+        localStorage.removeItem("logado");
+        window.location.href = "index.html";
+    });
+}
